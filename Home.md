@@ -1,0 +1,1 @@
+Welcome to the FF1MI wiki!
